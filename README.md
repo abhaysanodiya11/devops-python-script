@@ -49,5 +49,3 @@ python health_check.py --threshold 80 --url http://localhost:5000
 | `--url` | http://localhost:5000 | Service URL to health check |
 
 ---
-
-### Sample Output (log file)
